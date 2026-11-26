@@ -3,480 +3,428 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pablo Fuertes | Mobile Application Developer</title>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <title>Pablo Fuertes | Mobile Developer &amp; Claude AI Architecture</title>
+  <meta name="description" content="Pablo Fuertes — mobile developer (Swift, Flutter) who designs AI-assisted development with Claude: agent workflows, Claude API integration and team enablement.">
+  <meta name="theme-color" content="#F3F4F1">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-  <nav class="navbar" id="navbar">
-    <div class="nav-container">
-      <a href="#hero" class="nav-logo">PF<span class="accent">.</span></a>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+  <a class="skip-link" href="#profile">Skip to content</a>
+
+  <header class="index-bar" id="navbar">
+    <div class="index-inner">
+      <a href="#cover" class="index-mark" aria-label="Pablo Fuertes, back to top">
+        <span class="mono">A-00</span> P. Fuertes
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open drawing index" aria-expanded="false" aria-controls="navLinks">
         <span class="hamburger"></span>
       </button>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#about" class="nav-link">About</a></li>
-        <li><a href="#education" class="nav-link">Education</a></li>
-        <li><a href="#experience" class="nav-link">Experience</a></li>
-        <li><a href="#technologies" class="nav-link">Technologies</a></li>
-        <li><a href="#projects" class="nav-link">Projects</a></li>
-        <li><a href="#contact" class="nav-link">Contact</a></li>
-      </ul>
+      <nav aria-label="Drawing index">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#profile" class="nav-link"><span class="mono">A-01</span> Profile</a></li>
+          <li><a href="#claude" class="nav-link nav-link--ai"><span class="mono">A-02</span> Claude &amp; AI</a></li>
+          <li><a href="#experience" class="nav-link"><span class="mono">A-03</span> Experience</a></li>
+          <li><a href="#projects" class="nav-link"><span class="mono">A-04</span> Projects</a></li>
+          <li><a href="#stack" class="nav-link"><span class="mono">A-05</span> Stack</a></li>
+          <li><a href="#education" class="nav-link"><span class="mono">A-06</span> Education</a></li>
+          <li><a href="#contact" class="nav-link"><span class="mono">A-07</span> Contact</a></li>
+        </ul>
+      </nav>
     </div>
-  </nav>
+  </header>
 
-  <section class="hero" id="hero">
-    <div class="hero-bg-shapes">
-      <div class="shape shape-1"></div>
-      <div class="shape shape-2"></div>
-      <div class="shape shape-3"></div>
-    </div>
-    <div class="container hero-content">
-      <p class="hero-greeting reveal">Hello, I'm</p>
-      <h1 class="hero-name reveal">Pablo Fuertes</h1>
-      <h2 class="hero-title reveal">Mobile Application Developer</h2>
-      <p class="hero-description reveal">
-        Specialized in <strong>Swift</strong> and <strong>Flutter</strong>, crafting performant and elegant mobile experiences. Experienced across multiple programming languages and modern technologies.
-      </p>
-      <div class="hero-cta reveal">
-        <a href="#projects" class="btn btn-primary">View My Work</a>
-        <a href="#contact" class="btn btn-outline">Contact Me</a>
-      </div>
-      <div class="hero-scroll-indicator reveal">
-        <div class="mouse">
-          <div class="wheel"></div>
+  <main>
+    <section class="sheet cover" id="cover" aria-labelledby="cover-title">
+      <div class="sheet-frame cover-grid">
+        <div class="cover-copy">
+          <h1 class="cover-name" id="cover-title">Pablo<br>Fuertes</h1>
+          <p class="cover-role">Mobile developer — iOS (Swift) &amp; Flutter</p>
+          <p class="cover-ai"><span class="ai-tag">AI</span> I architect AI-assisted development with <strong>Claude</strong>: agent workflows, API integrations and the team practices around them.</p>
+          <div class="cover-actions">
+            <a href="mailto:pfuertesios@gmail.com" class="btn btn-primary">Email me</a>
+            <a href="https://www.linkedin.com/in/pablofu9" target="_blank" rel="noopener noreferrer" class="btn btn-line">LinkedIn</a>
+          </div>
         </div>
-        <span>Scroll Down</span>
-      </div>
-    </div>
-  </section>
 
-  <section class="section about" id="about">
-    <div class="container">
-      <h2 class="section-title reveal">About Me</h2>
-      <div class="section-line reveal"></div>
-      <div class="about-grid">
-        <div class="about-image reveal">
-          <div class="about-image-wrapper">
-            <img src="photo.png" alt="Pablo Fuertes" class="about-photo">
+        <figure class="cover-fig" aria-labelledby="fig1-caption">
+          <svg class="fig1" viewBox="0 0 640 500" role="img" aria-labelledby="fig1-title fig1-desc">
+            <title id="fig1-title">How I build with Claude</title>
+            <desc id="fig1-desc">Diagram: the architect and project context (CLAUDE.md, skills, hooks) feed a Claude orchestrator, which delegates to explore, implement and review subagents. They use MCP servers and the Claude API, and the result ships as iOS, Flutter and web apps.</desc>
+            <defs>
+              <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M0 0 L10 5 L0 10 z" class="fig-arrowhead"/>
+              </marker>
+            </defs>
+
+            <g class="fig-wires" fill="none">
+              <path class="wire" d="M190 68 H226" marker-end="url(#arrow)"/>
+              <path class="wire" d="M460 68 H414" marker-end="url(#arrow)"/>
+              <path class="wire" d="M320 96 V133 M120 133 H520 M120 133 V166 M320 133 V166 M520 133 V166"/>
+              <path class="wire" d="M120 222 V256 M320 222 V256 M520 222 V256 M120 256 H520 M165 256 V286 M475 256 V286"/>
+              <path class="wire" d="M165 342 V376 M475 342 V376 M120 376 H520 M120 376 V406 M320 376 V406 M520 376 V406"/>
+              <path class="dim" d="M40 470 H600 M40 462 V478 M600 462 V478"/>
+            </g>
+
+            <g class="fig-node fig-node--ctx" tabindex="0" data-note="Context I design: CLAUDE.md conventions, skills and hooks that keep every agent on the project's rules.">
+              <rect x="20" y="40" width="170" height="56"/>
+              <text x="105" y="66" class="fig-label">Context</text>
+              <text x="105" y="84" class="fig-sub">rules · skills · hooks</text>
+            </g>
+            <g class="fig-node fig-node--ai" tabindex="0" data-note="Claude orchestrates the work: plans, delegates to subagents and checks their output before anything ships.">
+              <rect x="230" y="40" width="180" height="56"/>
+              <text x="320" y="66" class="fig-label">Claude</text>
+              <text x="320" y="84" class="fig-sub">orchestrator</text>
+            </g>
+            <g class="fig-node" tabindex="0" data-note="Me: I define the architecture, the guardrails and the review loop, and I own the result.">
+              <rect x="460" y="40" width="160" height="56"/>
+              <text x="540" y="66" class="fig-label">Architect</text>
+              <text x="540" y="84" class="fig-sub">P. Fuertes</text>
+            </g>
+
+            <g class="fig-node fig-node--ai" tabindex="0" data-note="Subagents with narrow jobs and cheap models where they are enough: exploration, implementation, review.">
+              <rect x="40" y="166" width="160" height="56"/>
+              <text x="120" y="192" class="fig-label">Explore</text>
+              <text x="120" y="210" class="fig-sub">subagent</text>
+            </g>
+            <g class="fig-node fig-node--ai" tabindex="0" data-note="Subagents with narrow jobs and cheap models where they are enough: exploration, implementation, review.">
+              <rect x="240" y="166" width="160" height="56"/>
+              <text x="320" y="192" class="fig-label">Implement</text>
+              <text x="320" y="210" class="fig-sub">subagent</text>
+            </g>
+            <g class="fig-node fig-node--ai" tabindex="0" data-note="Subagents with narrow jobs and cheap models where they are enough: exploration, implementation, review.">
+              <rect x="440" y="166" width="160" height="56"/>
+              <text x="520" y="192" class="fig-label">Review</text>
+              <text x="520" y="210" class="fig-sub">subagent</text>
+            </g>
+
+            <g class="fig-node" tabindex="0" data-note="MCP servers connect agents to real tools and data sources.">
+              <rect x="40" y="286" width="250" height="56"/>
+              <text x="165" y="312" class="fig-label">MCP servers</text>
+              <text x="165" y="330" class="fig-sub">tools · data</text>
+            </g>
+            <g class="fig-node fig-node--ai" tabindex="0" data-note="Claude API inside products: tool use, retrieval (RAG) and prompt design.">
+              <rect x="350" y="286" width="250" height="56"/>
+              <text x="475" y="312" class="fig-label">Claude API</text>
+              <text x="475" y="330" class="fig-sub">tool use · RAG · prompts</text>
+            </g>
+
+            <g class="fig-node fig-node--out" tabindex="0" data-note="Native iOS apps in Swift, UIKit and SwiftUI.">
+              <rect x="40" y="406" width="160" height="48"/>
+              <text x="120" y="436" class="fig-label">iOS · Swift</text>
+            </g>
+            <g class="fig-node fig-node--out" tabindex="0" data-note="Cross-platform apps in Flutter and Dart.">
+              <rect x="240" y="406" width="160" height="48"/>
+              <text x="320" y="436" class="fig-label">Flutter</text>
+            </g>
+            <g class="fig-node fig-node--out" tabindex="0" data-note="Web front ends and back ends: Angular, Spring Boot.">
+              <rect x="440" y="406" width="160" height="48"/>
+              <text x="520" y="436" class="fig-label">Web</text>
+            </g>
+
+            <text x="320" y="494" class="fig-dim-label">One architect, many agents, shipped apps</text>
+          </svg>
+          <figcaption id="fig1-caption">
+            <span class="mono">Fig. 1</span>
+            <span class="fig-note" id="figNote" aria-live="polite">How I build with Claude. Hover or focus a block for detail.</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <dl class="title-block">
+        <div><dt>Drawn by</dt><dd>Pablo Fuertes</dd></div>
+        <div><dt>Discipline</dt><dd>Mobile · AI architecture</dd></div>
+        <div><dt>Location</dt><dd>Valladolid, Spain</dd></div>
+        <div><dt>Experience</dt><dd>4+ years · 15+ projects</dd></div>
+        <div><dt>Current</dt><dd>Getronics</dd></div>
+        <div><dt>Sheet</dt><dd><span class="mono">A-00 / A-07</span></dd></div>
+      </dl>
+    </section>
+
+    <section class="sheet" id="profile" aria-labelledby="profile-title">
+      <div class="sheet-frame">
+        <header class="sheet-head">
+          <span class="sheet-id mono">A-01</span>
+          <h2 class="sheet-title" id="profile-title">Profile</h2>
+        </header>
+        <div class="profile-grid">
+          <div class="profile-photo">
+            <img src="photo.png" alt="Portrait of Pablo Fuertes" width="1024" height="1024" loading="lazy">
           </div>
-          <div class="about-image-accent"></div>
-        </div>
-        <div class="about-content reveal">
-          <p class="about-intro">
-            I'm a passionate mobile developer dedicated to building high-quality, user-centric mobile experiences. With a strong foundation in <strong>iOS development using Swift</strong> and <strong>cross-platform development using Flutter</strong>, I bring ideas to life through clean architecture and thoughtful design.
-          </p>
-          <p>
-            I'm deeply passionate about software architectures and how well-structured systems make applications scalable and maintainable. My curiosity drives me to continuously learn about everything — from emerging technologies and frameworks to new ways of thinking about problems. I believe that a broad understanding of different domains makes you a better developer.
-          </p>
-          <p>
-            Beyond coding, I genuinely enjoy managing teams and staying in close contact with people. I thrive when collaborating with others, sharing knowledge, and helping a team grow together. Having worked with multiple programming languages and frameworks, I bring a versatile perspective to every project — whether it's a native iOS app, a cross-platform solution, or leading a team to deliver polished products that users love.
-          </p>
-          <div class="about-stats">
-            <div class="stat">
-              <span class="stat-number">4+</span>
-              <span class="stat-label">Years Experience</span>
-            </div>
-            <div class="stat">
-              <span class="stat-number">15+</span>
-              <span class="stat-label">Projects Delivered</span>
-            </div>
-            <div class="stat">
-              <span class="stat-number">10+</span>
-              <span class="stat-label">Technologies</span>
-            </div>
+          <div class="profile-text">
+            <p class="lead">Over four years and 15+ delivered projects, I have built mobile apps that are fast, maintainable and pleasant to use — natively for <strong>iOS with Swift</strong> and cross-platform with <strong>Flutter</strong> — and what I care about most is the architecture underneath them.</p>
+            <p><span class="ai-tag">AI</span> AI is part of how I work every day. I use <strong>GitHub Copilot</strong> and, above all, <strong>Claude</strong>, and I go beyond using it: I design how it is used. That means agent and subagent workflows in Claude Code (skills, hooks, MCP), integrating the Claude API into apps and services, and helping other developers adopt AI with good judgement.</p>
+            <p>I enjoy working closely with people: coordinating with backend, UX/UI and QA, sharing knowledge and helping a team grow. A background in business administration helps me keep product and business needs in view.</p>
           </div>
-          <a href="#contact" class="btn btn-primary">Get In Touch</a>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="section education" id="education">
-    <div class="container">
-      <h2 class="section-title reveal">Education</h2>
-      <div class="section-line reveal"></div>
-      <div class="timeline">
-        <div class="timeline-item reveal">
-          <div class="timeline-marker"></div>
-          <div class="timeline-content">
-            <span class="timeline-date">Sep 2022 — Mar 2023</span>
-            <h3 class="timeline-title">Multiplatform Application Development (DAM)</h3>
-            <p class="timeline-institution">I.E.S Ribera De Castilla</p>
-            <p class="timeline-location">Valladolid, Spain</p>
-            <p class="timeline-description">
-              Specialized in designing and developing applications for multiple platforms, including mobile, web, and desktop environments. Gained hands-on experience with Java, Android, databases, and software architecture patterns.
-            </p>
+    <section class="sheet sheet--ai" id="claude" aria-labelledby="claude-title">
+      <div class="sheet-frame">
+        <header class="sheet-head">
+          <span class="sheet-id mono">A-02</span>
+          <h2 class="sheet-title" id="claude-title">Claude &amp; AI architecture</h2>
+        </header>
+        <p class="sheet-lead">Using an AI assistant is a skill; designing how a team and a product use it is architecture. This is the part of my work I am most deliberate about.</p>
+
+        <div class="schedule ai-schedule">
+          <div class="schedule-row schedule-row--head" aria-hidden="true">
+            <span>Ref</span><span>Area</span><span>What I do</span><span>Tools</span>
           </div>
-        </div>
-        <div class="timeline-item reveal">
-          <div class="timeline-marker"></div>
-          <div class="timeline-content">
-            <span class="timeline-date">Mar 2019 — May 2022</span>
-            <h3 class="timeline-title">Bachelor's Degree in Business Administration and Management (ADE) — Up to 3rd Year</h3>
-            <p class="timeline-institution">University of Valladolid (UVA)</p>
-            <p class="timeline-location">Valladolid, Spain</p>
-            <p class="timeline-description">
-              Studied business administration, project management, and organizational leadership. This background enriches my approach to software development with a strong understanding of business needs and team coordination.
-            </p>
-          </div>
-        </div>
-        <div class="timeline-item reveal">
-          <div class="timeline-marker"></div>
-          <div class="timeline-content">
-            <span class="timeline-date">Sep 2017 — Mar 2019</span>
-            <h3 class="timeline-title">Web Application Development (DAW)</h3>
-            <p class="timeline-institution">I.E.S Galileo</p>
-            <p class="timeline-location">Valladolid, Spain</p>
-            <p class="timeline-description">
-              Learned web development fundamentals including front-end and back-end technologies, databases, and deployment. Built a solid foundation in programming logic, client-server architectures, and agile methodologies.
-            </p>
-          </div>
+          <article class="schedule-row">
+            <span class="bubble mono">1</span>
+            <h3>Agent workflows</h3>
+            <p>Design Claude Code setups where an orchestrator delegates to subagents with narrow jobs, backed by project rules (CLAUDE.md), reusable skills, hooks for automatic checks and MCP servers for tools and data.</p>
+            <ul class="tags"><li>Claude Code</li><li>Subagents</li><li>Skills</li><li>Hooks</li><li>MCP</li></ul>
+          </article>
+          <article class="schedule-row">
+            <span class="bubble mono">2</span>
+            <h3>Claude API integration</h3>
+            <p>Integrate Claude into apps and services: tool use, retrieval-augmented generation (RAG), prompt design and choosing the right model for each job.</p>
+            <ul class="tags"><li>Claude API</li><li>Tool use</li><li>RAG</li><li>Prompting</li></ul>
+          </article>
+          <article class="schedule-row">
+            <span class="bubble mono">3</span>
+            <h3>Training &amp; leadership</h3>
+            <p>Guide and train other developers in applied AI for software development: when to delegate to an agent, how to review its output and how to keep code quality high.</p>
+            <ul class="tags"><li>Mentoring</li><li>Team practices</li></ul>
+          </article>
+          <article class="schedule-row">
+            <span class="bubble mono">4</span>
+            <h3>Daily AI-assisted delivery</h3>
+            <p>Extensive hands-on use of GitHub Copilot and especially Claude across mobile, web and backend work — always with human review before anything ships.</p>
+            <ul class="tags"><li>Claude</li><li>GitHub Copilot</li></ul>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="section experience" id="experience">
-    <div class="container">
-      <h2 class="section-title reveal">Work Experience</h2>
-      <div class="section-line reveal"></div>
-      <div class="timeline">
-        <div class="timeline-item reveal">
-          <div class="timeline-marker"></div>
-          <div class="timeline-content">
-            <span class="timeline-date">Jun 2025 — Present</span>
-            <h3 class="timeline-title">Mobile Developer</h3>
-            <p class="timeline-institution">Getronics</p>
-            <p class="timeline-location">Valladolid, Spain</p>
-            <ul class="timeline-list">
-              <li>Development of mobile applications in Flutter and Swift, participating in the design of scalable and maintainable architectures.</li>
-              <li>REST API integration, authentication, testing (XCTest), and working under clean architectures.</li>
+    <section class="sheet" id="experience" aria-labelledby="experience-title">
+      <div class="sheet-frame">
+        <header class="sheet-head">
+          <span class="sheet-id mono">A-03</span>
+          <h2 class="sheet-title" id="experience-title">Experience</h2>
+        </header>
+
+        <article class="job">
+          <p class="job-date mono">Jun 2025 — Present</p>
+          <div class="job-body">
+            <h3 class="job-role">Mobile Developer <span class="job-co">Getronics · Valladolid</span></h3>
+            <ul class="job-list">
+              <li>Mobile apps in Flutter and Swift, contributing to scalable, maintainable architectures.</li>
+              <li>REST API integration, authentication, testing (XCTest) and clean architecture.</li>
+              <li class="is-ai"><span class="ai-tag">AI</span> AI-assisted development with GitHub Copilot and especially Claude: designing agent workflows (subagents, skills, hooks, MCP), integrating the Claude API, and training colleagues in applied AI.</li>
               <li>Collaboration in multidisciplinary teams (backend, UX/UI, QA).</li>
             </ul>
-            <p class="timeline-description" style="margin-top: 12px;"><strong>Projects:</strong></p>
-            <ul class="timeline-list">
-              <li><strong>Gatwick Airport</strong> — Official Gatwick Airport app</li>
-              <li><strong>Booker</strong> — British food chain app</li>
-              <li><strong>CPA</strong> — Andalusian regional board app</li>
-              <li><strong>GSS CYL</strong> — Social services management app of Castilla y León</li>
-            </ul>
+            <table class="proj-table">
+              <thead><tr><th scope="col" colspan="2">Projects at Getronics</th></tr></thead>
+              <tbody>
+                <tr><th scope="row"><a href="#p-portafirmas">Portafirmas Extremadura</a></th><td>Mobile app for digitally signing documents with digital certificates</td></tr>
+                <tr><th scope="row"><a href="#p-civitas">Civitas</a></th><td>Migration of a health system from Java Swing to Spring Boot and Angular</td></tr>
+                <tr><th scope="row"><a href="#p-gatwick">Gatwick Airport</a></th><td>Official Gatwick Airport app</td></tr>
+                <tr><th scope="row"><a href="#p-booker">Booker</a></th><td>British food chain app</td></tr>
+                <tr><th scope="row"><a href="#p-cpa">CPA Andalucía</a></th><td>Andalusian regional board app</td></tr>
+                <tr><th scope="row">GSS CYL</th><td>Social services management app of Castilla y León</td></tr>
+              </tbody>
+            </table>
           </div>
-        </div>
-        <div class="timeline-item reveal">
-          <div class="timeline-marker"></div>
-          <div class="timeline-content">
-            <span class="timeline-date">Mar 2023 — Jan 2025</span>
-            <h3 class="timeline-title">iOS Developer</h3>
-            <p class="timeline-institution">Five Flames Mobile</p>
-            <p class="timeline-location">Valladolid, Spain</p>
-            <ul class="timeline-list">
-              <li>Development of iOS applications with Swift, UIKit, and SwiftUI, covering the entire product lifecycle.</li>
-              <li>REST API integration, authentication, testing (XCTest), and working under clean architectures.</li>
+        </article>
+
+        <article class="job">
+          <p class="job-date mono">Mar 2023 — Jan 2025</p>
+          <div class="job-body">
+            <h3 class="job-role">iOS Developer <span class="job-co">Five Flames Mobile · Valladolid</span></h3>
+            <ul class="job-list">
+              <li>iOS apps with Swift, UIKit and SwiftUI across the full product lifecycle.</li>
+              <li>REST API integration, authentication, testing (XCTest) and clean architecture.</li>
               <li>Collaboration in multidisciplinary teams (backend, UX/UI, QA).</li>
             </ul>
-            <p class="timeline-description" style="margin-top: 12px;"><strong>Projects:</strong></p>
-            <ul class="timeline-list">
-              <li><strong>Guaguas LPA</strong> — Official mobility app of Las Palmas</li>
-              <li><strong>Shannon Employee App</strong> — Internal app for Shannon Airport</li>
-              <li><strong>I66</strong> — American highway toll control app</li>
-              <li><strong>Samyl Empleado</strong> — Employee time tracking app</li>
+            <table class="proj-table">
+              <thead><tr><th scope="col" colspan="2">Projects at Five Flames Mobile</th></tr></thead>
+              <tbody>
+                <tr><th scope="row"><a href="#p-guaguas">Guaguas LPA</a></th><td>Official mobility app of Las Palmas</td></tr>
+                <tr><th scope="row"><a href="#p-shannon">Shannon Employee App</a></th><td>Internal app for Shannon Airport</td></tr>
+                <tr><th scope="row">I66</th><td>American highway toll control app</td></tr>
+                <tr><th scope="row">Samyl Empleado</th><td>Employee time tracking app</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="job">
+          <p class="job-date mono">Apr 2019 — Nov 2019</p>
+          <div class="job-body">
+            <h3 class="job-role">Front-End Web Developer <span class="job-co">Astibot S.A. · Valladolid</span></h3>
+            <ul class="job-list">
+              <li>Front-end development with Angular, modular architecture and responsive design with HTML, CSS and Bootstrap.</li>
             </ul>
           </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="sheet" id="projects" aria-labelledby="projects-title">
+      <div class="sheet-frame">
+        <header class="sheet-head">
+          <span class="sheet-id mono">A-04</span>
+          <h2 class="sheet-title" id="projects-title">Selected projects</h2>
+        </header>
+
+        <div class="details">
+          <article class="detail detail--wide" id="p-portafirmas">
+            <svg class="detail-drawing" viewBox="0 0 280 160" aria-hidden="true">
+              <rect x="20" y="10" width="78" height="140" rx="12" class="dl"/>
+              <path d="M30 34 H88 M30 46 H80 M30 58 H86 M30 70 H70" class="dl dl--thin"/>
+              <path d="M32 104 c8 -14 14 6 20 -6 s10 10 18 -2" class="dl dl--sign"/>
+              <path d="M30 116 H88" class="dl dl--thin"/>
+              <path d="M108 80 H160" class="dl dl--lead" marker-end="url(#arrow)"/>
+              <circle cx="206" cy="80" r="40" class="dl"/>
+              <circle cx="206" cy="80" r="30" class="dl dl--thin"/>
+              <path d="M190 80 l11 11 l21 -22" class="dl dl--sign"/>
+            </svg>
+            <div class="detail-text">
+              <h3><span class="bubble mono">1</span> Portafirmas Extremadura</h3>
+              <p>Mobile app for digitally signing documents with digital certificates — documents arrive, are reviewed and signed from the phone.</p>
+              <ul class="tags"><li>Mobile</li><li>Digital signature</li><li>Certificates</li></ul>
+              <p class="detail-ref mono">Getronics · 2025–</p>
+            </div>
+          </article>
+
+          <article class="detail detail--wide" id="p-civitas">
+            <svg class="detail-drawing" viewBox="0 0 280 160" aria-hidden="true">
+              <rect x="14" y="30" width="96" height="100" class="dl"/>
+              <path d="M14 46 H110 M24 62 H70 M24 76 H96 M24 90 H60 M24 104 H88" class="dl dl--thin"/>
+              <path d="M118 80 H158" class="dl dl--lead" marker-end="url(#arrow)"/>
+              <rect x="166" y="22" width="100" height="50" class="dl"/>
+              <rect x="166" y="90" width="100" height="50" class="dl"/>
+              <path d="M216 72 V90" class="dl dl--thin"/>
+              <text x="62" y="148" class="dl-label">Swing</text>
+              <text x="216" y="52" class="dl-label">Angular</text>
+              <text x="216" y="120" class="dl-label">Spring Boot</text>
+            </svg>
+            <div class="detail-text">
+              <h3><span class="bubble mono">2</span> Civitas</h3>
+              <p>Migration of a health-sector system from a Java Swing desktop client to a Spring Boot back end with an Angular front end.</p>
+              <ul class="tags"><li>Java</li><li>Swing</li><li>Spring Boot</li><li>Angular</li></ul>
+              <p class="detail-ref mono">Getronics · 2025–</p>
+            </div>
+          </article>
+
         </div>
-        <div class="timeline-item reveal">
-          <div class="timeline-marker"></div>
-          <div class="timeline-content">
-            <span class="timeline-date">Apr 2019 — Nov 2019</span>
-            <h3 class="timeline-title">Front-End Web Developer</h3>
-            <p class="timeline-institution">Astibot S.A.</p>
-            <p class="timeline-location">Valladolid, Spain</p>
-            <ul class="timeline-list">
-              <li>Frontend development with Angular, modular architecture, and responsive design with HTML, CSS, and Bootstrap.</li>
+
+        <table class="schedule-table">
+          <thead>
+            <tr><th scope="col">Ref</th><th scope="col">Project</th><th scope="col">Employer</th><th scope="col">What it does</th><th scope="col">Stack</th></tr>
+          </thead>
+          <tbody>
+            <tr id="p-gatwick"><td><span class="bubble mono">3</span></td><th scope="row">Gatwick Airport</th><td>Getronics</td><td>Official airport app: flight tracking, terminal navigation, retail and dining, real-time travel updates for millions of passengers.</td><td>Swift · UIKit · Firebase · Push</td></tr>
+            <tr id="p-guaguas"><td><span class="bubble mono">4</span></td><th scope="row">Guaguas LPA</th><td>Five Flames</td><td>Official mobility app for Las Palmas de Gran Canaria: real-time bus tracking, route planning and schedules.</td><td>Swift · SwiftUI · Maps</td></tr>
+            <tr id="p-booker"><td><span class="bubble mono">5</span></td><th scope="row">Booker</th><td>Getronics</td><td>Cross-platform app for a UK food retail chain: browsing, ordering, store locator and loyalty.</td><td>Flutter · Dart · Firebase</td></tr>
+            <tr id="p-cpa"><td><span class="bubble mono">6</span></td><th scope="row">CPA Andalucía</th><td>Getronics</td><td>Accessible app for elderly users to book activities and workshops, with reminder notifications.</td><td>Flutter · Dart · Firebase · Push</td></tr>
+            <tr id="p-shannon"><td><span class="bubble mono">7</span></td><th scope="row">Shannon Airport</th><td>Five Flames</td><td>Native employee app for airport staff: operations, shift coordination and resource tracking.</td><td>Swift · UIKit · Push</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sheet" id="stack" aria-labelledby="stack-title">
+      <div class="sheet-frame">
+        <header class="sheet-head">
+          <span class="sheet-id mono">A-05</span>
+          <h2 class="sheet-title" id="stack-title">Stack</h2>
+        </header>
+        <div class="legend">
+          <div class="legend-group legend-group--ai">
+            <h3><span class="ai-tag">AI</span> AI tooling</h3>
+            <ul><li>Claude</li><li>Claude Code</li><li>Claude API</li><li>MCP</li><li>GitHub Copilot</li></ul>
+          </div>
+          <div class="legend-group">
+            <h3>Mobile</h3>
+            <ul><li>Swift</li><li>SwiftUI · UIKit</li><li>Flutter</li><li>Dart</li><li>Kotlin</li><li>Xcode</li><li>Firebase</li></ul>
+          </div>
+          <div class="legend-group">
+            <h3>Web &amp; back end</h3>
+            <ul><li>Angular</li><li>React</li><li>TypeScript</li><li>Java</li><li>Spring Boot</li><li>VS Code</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="education" aria-labelledby="education-title">
+      <div class="sheet-frame">
+        <header class="sheet-head">
+          <span class="sheet-id mono">A-06</span>
+          <h2 class="sheet-title" id="education-title">Education</h2>
+        </header>
+        <article class="job">
+          <p class="job-date mono">Sep 2022 — Mar 2023</p>
+          <div class="job-body">
+            <h3 class="job-role">Multiplatform Application Development (DAM) <span class="job-co">I.E.S. Ribera de Castilla · Valladolid</span></h3>
+            <p>Applications for mobile, web and desktop: Java, Android, databases and software architecture patterns.</p>
+          </div>
+        </article>
+        <article class="job">
+          <p class="job-date mono">Mar 2019 — May 2022</p>
+          <div class="job-body">
+            <h3 class="job-role">Business Administration and Management (ADE), up to 3rd year <span class="job-co">University of Valladolid · Valladolid</span></h3>
+            <p>Business administration, project management and organisational leadership — a strong grounding in business needs and team coordination.</p>
+          </div>
+        </article>
+        <article class="job">
+          <p class="job-date mono">Sep 2017 — Mar 2019</p>
+          <div class="job-body">
+            <h3 class="job-role">Web Application Development (DAW) <span class="job-co">I.E.S. Galileo · Valladolid</span></h3>
+            <p>Front-end and back-end fundamentals, databases, deployment, client-server architecture and agile methods.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="sheet sheet--contact" id="contact" aria-labelledby="contact-title">
+      <div class="sheet-frame">
+        <header class="sheet-head">
+          <span class="sheet-id mono">A-07</span>
+          <h2 class="sheet-title" id="contact-title">Contact</h2>
+        </header>
+        <div class="contact-grid">
+          <div class="contact-main">
+            <p class="contact-lead">Looking for a mobile developer who can also shape how your team builds with Claude? Write to me.</p>
+            <a class="contact-email" href="mailto:pfuertesios@gmail.com">pfuertesios@gmail.com</a>
+            <ul class="contact-links">
+              <li><a href="https://www.linkedin.com/in/pablofu9" target="_blank" rel="noopener noreferrer">LinkedIn <span class="handle">/in/pablofu9</span></a></li>
+              <li><a href="https://github.com/pablofu9" target="_blank" rel="noopener noreferrer">GitHub <span class="handle">/pablofu9</span></a></li>
+              <li><a href="https://medium.com/@pfuertesios" target="_blank" rel="noopener noreferrer">Medium <span class="handle">@pfuertesios</span></a></li>
             </ul>
           </div>
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" required>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <p class="form-hint" id="formHint">Opens your email app with the message ready to send.</p>
+            <button type="submit" class="btn btn-primary">Compose email</button>
+          </form>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section class="section technologies" id="technologies">
-    <div class="container">
-      <h2 class="section-title reveal">Technologies</h2>
-      <div class="section-line reveal"></div>
-      <div class="tech-grid">
-
-        <div class="tech-card reveal" style="--delay: 0s">
-          <div class="tech-icon-wrapper">
-            <i class="devicon-xcode-plain tech-icon-lib"></i>
-          </div>
-          <h4 class="tech-name">Xcode</h4>
-          <div class="tech-orbit"><div class="tech-dot"></div></div>
-        </div>
-
-        <div class="tech-card reveal" style="--delay: 0.08s">
-          <div class="tech-icon-wrapper">
-            <i class="devicon-swift-plain tech-icon-lib"></i>
-          </div>
-          <h4 class="tech-name">Swift</h4>
-          <div class="tech-orbit"><div class="tech-dot"></div></div>
-        </div>
-
-        <div class="tech-card reveal" style="--delay: 0.16s">
-          <div class="tech-icon-wrapper">
-            <i class="devicon-flutter-plain tech-icon-lib"></i>
-          </div>
-          <h4 class="tech-name">Flutter</h4>
-          <div class="tech-orbit"><div class="tech-dot"></div></div>
-        </div>
-
-        <div class="tech-card reveal" style="--delay: 0.24s">
-          <div class="tech-icon-wrapper">
-            <i class="devicon-vscode-plain tech-icon-lib"></i>
-          </div>
-          <h4 class="tech-name">VS Code</h4>
-          <div class="tech-orbit"><div class="tech-dot"></div></div>
-        </div>
-
-        <div class="tech-card reveal" style="--delay: 0.32s">
-          <div class="tech-icon-wrapper">
-            <i class="devicon-firebase-plain tech-icon-lib"></i>
-          </div>
-          <h4 class="tech-name">Firebase</h4>
-          <div class="tech-orbit"><div class="tech-dot"></div></div>
-        </div>
-
-        <div class="tech-card reveal" style="--delay: 0.40s">
-          <div class="tech-icon-wrapper">
-            <i class="devicon-dart-plain tech-icon-lib"></i>
-          </div>
-          <h4 class="tech-name">Dart</h4>
-          <div class="tech-orbit"><div class="tech-dot"></div></div>
-        </div>
-
-        <div class="tech-card reveal" style="--delay: 0.48s">
-          <div class="tech-icon-wrapper">
-            <i class="devicon-kotlin-plain tech-icon-lib"></i>
-          </div>
-          <h4 class="tech-name">Kotlin</h4>
-          <div class="tech-orbit"><div class="tech-dot"></div></div>
-        </div>
-
-        <div class="tech-card reveal" style="--delay: 0.56s">
-          <div class="tech-icon-wrapper">
-            <i class="devicon-react-original tech-icon-lib"></i>
-          </div>
-          <h4 class="tech-name">React</h4>
-          <div class="tech-orbit"><div class="tech-dot"></div></div>
-        </div>
-
-        <div class="tech-card reveal" style="--delay: 0.64s">
-          <div class="tech-icon-wrapper">
-            <i class="devicon-typescript-plain tech-icon-lib"></i>
-          </div>
-          <h4 class="tech-name">TypeScript</h4>
-          <div class="tech-orbit"><div class="tech-dot"></div></div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <section class="section projects" id="projects">
-    <div class="container">
-      <h2 class="section-title reveal">Projects</h2>
-      <div class="section-line reveal"></div>
-      <div class="projects-grid">
-        <div class="project-card reveal">
-          <div class="project-card-header">
-            <div class="project-icon">
-              <i class="devicon-swift-plain"></i>
-            </div>
-          </div>
-          <h3 class="project-title">Shannon Airport</h3>
-          <p class="project-description">
-            Employee application for Shannon Airport staff. Internal tool for operations management, shift coordination, and airport resource tracking built natively for iOS.
-          </p>
-          <div class="project-tech">
-            <span class="tech-tag">Swift</span>
-            <span class="tech-tag">UIKit</span>
-            <span class="tech-tag">REST API</span>
-            <span class="tech-tag">Push Notifications</span>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-card-header">
-            <div class="project-icon">
-              <i class="devicon-swift-plain"></i>
-            </div>
-          </div>
-          <h3 class="project-title">Guaguas LPA</h3>
-          <p class="project-description">
-            Official mobility app for Las Palmas de Gran Canaria. Provides real-time bus tracking, route planning, schedules, and transport information for the city's public transit network.
-          </p>
-          <div class="project-tech">
-            <span class="tech-tag">Swift</span>
-            <span class="tech-tag">SwiftUI</span>
-            <span class="tech-tag">REST API</span>
-            <span class="tech-tag">Push Notifications</span>
-            <span class="tech-tag">Maps</span>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-card-header">
-            <div class="project-icon">
-              <i class="devicon-swift-plain"></i>
-            </div>
-          </div>
-          <h3 class="project-title">Gatwick Airport</h3>
-          <p class="project-description">
-            Official app for Gatwick Airport. Offers flight tracking, terminal navigation, retail and dining information, and real-time travel updates for millions of passengers traveling through the airport.
-          </p>
-          <div class="project-tech">
-            <span class="tech-tag">Swift</span>
-            <span class="tech-tag">UIKit</span>
-            <span class="tech-tag">REST API</span>
-            <span class="tech-tag">Push Notifications</span>
-            <span class="tech-tag">Firebase</span>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-card-header">
-            <div class="project-icon">
-              <i class="devicon-flutter-plain"></i>
-            </div>
-          </div>
-          <h3 class="project-title">CPA Andalucía</h3>
-          <p class="project-description">
-            Application for the Andalusian regional board enabling elderly users to book activities and workshops. Designed with accessibility in mind, featuring an intuitive interface and push notification reminders.
-          </p>
-          <div class="project-tech">
-            <span class="tech-tag">Flutter</span>
-            <span class="tech-tag">Dart</span>
-            <span class="tech-tag">Firebase</span>
-            <span class="tech-tag">Push Notifications</span>
-            <span class="tech-tag">REST API</span>
-          </div>
-        </div>
-
-        <div class="project-card reveal">
-          <div class="project-card-header">
-            <div class="project-icon">
-              <i class="devicon-flutter-plain"></i>
-            </div>
-          </div>
-          <h3 class="project-title">Booker App</h3>
-          <p class="project-description">
-            Cross-platform application for a UK food retail chain. Enables product browsing, ordering, store locator, and loyalty features, delivering a seamless experience across iOS and Android.
-          </p>
-          <div class="project-tech">
-            <span class="tech-tag">Flutter</span>
-            <span class="tech-tag">Dart</span>
-            <span class="tech-tag">Firebase</span>
-            <span class="tech-tag">Push Notifications</span>
-            <span class="tech-tag">REST API</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section contact" id="contact">
-    <div class="container">
-      <h2 class="section-title reveal">Get In Touch</h2>
-      <div class="section-line reveal"></div>
-      <p class="contact-subtitle reveal">Have a project in mind or just want to say hello? I'd love to hear from you.</p>
-      <div class="contact-grid">
-        <div class="contact-info reveal">
-          <div class="contact-card">
-            <div class="contact-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            </div>
-            <div>
-              <h4>Email</h4>
-              <a href="mailto:pfuertesios@gmail.com">pfuertesios@gmail.com</a>
-            </div>
-          </div>
-          <div class="contact-card">
-            <div class="contact-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-            </div>
-            <div>
-              <h4>LinkedIn</h4>
-              <a href="https://www.linkedin.com/in/pablofu9" target="_blank" rel="noopener noreferrer">linkedin.com/in/pablofu9</a>
-            </div>
-          </div>
-          <div class="contact-card">
-            <div class="contact-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13.5 4.1c1.8-.5 3.6.1 4.7 1.6 1 1.3 2.2 1.6 3.4 1.2-.4 1.6-1 3.1-1.7 4.5-.7 1.3-1.5 2.5-2.5 3.5-1 1-2.2 1.8-3.5 2.3-1.3.5-2.7.8-4.2.8-1.4 0-2.7-.3-3.9-.8 1.3-.1 2.5-.5 3.6-1.2-1-.1-1.9-.5-2.6-1.2-.7-.7-1.2-1.5-1.4-2.5.6.2 1.2.2 1.8.1-1.1-.5-1.9-1.3-2.4-2.4-.5-1.1-.6-2.2-.3-3.4 1.2 1.5 2.7 2.6 4.6 3.3 1.9.7 3.8.8 5.8.4-.2-.8-.2-1.6.1-2.4.3-.8.8-1.4 1.5-1.8.7-.5 1.5-.7 2.3-.7.8 0 1.6.3 2.2.8.7-.1 1.4-.4 2-.8-.2.7-.7 1.3-1.3 1.7.6-.1 1.2-.3 1.8-.6-.4.7-1 1.3-1.7 1.8z"/><path d="M4 0C1.8 0 0 1.8 0 4v16c0 2.2 1.8 4 4 4h16c2.2 0 4-1.8 4-4V4c0-2.2-1.8-4-4-4H4z"/></svg>
-            </div>
-            <div>
-              <h4>Medium</h4>
-              <a href="https://medium.com/@pfuertesios" target="_blank" rel="noopener noreferrer">medium.com/@pfuertesios</a>
-            </div>
-          </div>
-          <div class="contact-card">
-            <div class="contact-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-            </div>
-            <div>
-              <h4>GitHub</h4>
-              <a href="https://github.com/pablofu9" target="_blank" rel="noopener noreferrer">github.com/pablofu9</a>
-            </div>
-          </div>
-        </div>
-        <form class="contact-form reveal" id="contactForm">
-          <div class="form-group">
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name" placeholder="Your name" required>
-          </div>
-          <div class="form-group">
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" placeholder="you@example.com" required>
-          </div>
-          <div class="form-group">
-            <label for="subject">Subject</label>
-            <input type="text" id="subject" name="subject" placeholder="What's this about?" required>
-          </div>
-          <div class="form-group">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
-        </form>
-      </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
   <footer class="footer">
-    <div class="container">
-      <div class="footer-content">
-        <a href="#hero" class="footer-logo">Pablo Fuertes</a>
-        <p class="footer-text">Mobile Application Developer</p>
-        <div class="footer-socials">
-          <a href="https://github.com/pablofu9" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="GitHub">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-          </a>
-          <a href="https://www.linkedin.com/in/pablofu9" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="LinkedIn">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-          </a>
-          <a href="https://medium.com/@pfuertesios" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="Medium">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/></svg>
-          </a>
-          <a href="mailto:pfuertesios@gmail.com" class="footer-social" aria-label="Email">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-          </a>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; 2026 Pablo Fuertes. All rights reserved.</p>
-      </div>
+    <div class="sheet-frame footer-inner">
+      <span>Pablo Fuertes — Mobile developer · Claude AI architecture</span>
+      <span class="mono">Rev. 2026 · Valladolid</span>
     </div>
   </footer>
 

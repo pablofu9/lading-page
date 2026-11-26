@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-26T08:19:29.760712+00:00",
+  "title": "Design System: Pablo Fuertes — CV",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Drafting Paper",
+        "tonalRamp": [
+          "oklch(15% 0.002 122)",
+          "oklch(26% 0.003 122)",
+          "oklch(38% 0.003 122)",
+          "oklch(49% 0.004 122)",
+          "oklch(61% 0.004 122)",
+          "oklch(72% 0.003 122)",
+          "oklch(84% 0.003 122)",
+          "oklch(95% 0.002 122)"
+        ],
+        "canonical": "oklch(96.6% 0.004 122)"
+      },
+      "paper-deep": {
+        "role": "neutral",
+        "displayName": "Deep Paper",
+        "tonalRamp": [
+          "oklch(15% 0.003 124)",
+          "oklch(26% 0.004 124)",
+          "oklch(38% 0.005 124)",
+          "oklch(49% 0.006 124)",
+          "oklch(61% 0.006 124)",
+          "oklch(72% 0.005 124)",
+          "oklch(84% 0.004 124)",
+          "oklch(95% 0.003 124)"
+        ],
+        "canonical": "oklch(93.7% 0.007 124)"
+      },
+      "grid": {
+        "role": "neutral",
+        "displayName": "Grid Blue (minor)",
+        "tonalRamp": [
+          "oklch(15% 0.092 261)",
+          "oklch(26% 0.119 261)",
+          "oklch(38% 0.147 261)",
+          "oklch(49% 0.174 261)",
+          "oklch(61% 0.174 261)",
+          "oklch(72% 0.147 261)",
+          "oklch(84% 0.119 261)",
+          "oklch(95% 0.092 261)"
+        ]
+      },
+      "grid-major": {
+        "role": "neutral",
+        "displayName": "Grid Blue (major)",
+        "tonalRamp": [
+          "oklch(15% 0.092 261)",
+          "oklch(26% 0.119 261)",
+          "oklch(38% 0.147 261)",
+          "oklch(49% 0.174 261)",
+          "oklch(61% 0.174 261)",
+          "oklch(72% 0.147 261)",
+          "oklch(84% 0.119 261)",
+          "oklch(95% 0.092 261)"
+        ]
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Drafting Navy",
+        "tonalRamp": [
+          "oklch(15% 0.028 264)",
+          "oklch(26% 0.036 264)",
+          "oklch(38% 0.044 264)",
+          "oklch(49% 0.052 264)",
+          "oklch(61% 0.052 264)",
+          "oklch(72% 0.044 264)",
+          "oklch(84% 0.036 264)",
+          "oklch(95% 0.028 264)"
+        ],
+        "canonical": "oklch(25.2% 0.056 264)"
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "tonalRamp": [
+          "oklch(15% 0.025 265)",
+          "oklch(26% 0.032 265)",
+          "oklch(38% 0.039 265)",
+          "oklch(49% 0.047 265)",
+          "oklch(61% 0.047 265)",
+          "oklch(72% 0.039 265)",
+          "oklch(84% 0.032 265)",
+          "oklch(95% 0.025 265)"
+        ],
+        "canonical": "oklch(41.0% 0.050 265)"
+      },
+      "ink-faint": {
+        "role": "neutral",
+        "displayName": "Faint Ink",
+        "tonalRamp": [
+          "oklch(15% 0.020 266)",
+          "oklch(26% 0.026 266)",
+          "oklch(38% 0.032 266)",
+          "oklch(49% 0.037 266)",
+          "oklch(61% 0.037 266)",
+          "oklch(72% 0.032 266)",
+          "oklch(84% 0.026 266)",
+          "oklch(95% 0.020 266)"
+        ],
+        "canonical": "oklch(51.7% 0.040 266)"
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "tonalRamp": [
+          "oklch(15% 0.028 264)",
+          "oklch(26% 0.036 264)",
+          "oklch(38% 0.044 264)",
+          "oklch(49% 0.052 264)",
+          "oklch(61% 0.052 264)",
+          "oklch(72% 0.044 264)",
+          "oklch(84% 0.036 264)",
+          "oklch(95% 0.028 264)"
+        ]
+      },
+      "rule-strong": {
+        "role": "primary",
+        "displayName": "Strong Rule (Drafting Navy)",
+        "tonalRamp": [
+          "oklch(15% 0.028 264)",
+          "oklch(26% 0.036 264)",
+          "oklch(38% 0.044 264)",
+          "oklch(49% 0.052 264)",
+          "oklch(61% 0.052 264)",
+          "oklch(72% 0.044 264)",
+          "oklch(84% 0.036 264)",
+          "oklch(95% 0.028 264)"
+        ],
+        "canonical": "oklch(25.2% 0.056 264)"
+      },
+      "blue": {
+        "role": "secondary",
+        "displayName": "Construction Blue",
+        "tonalRamp": [
+          "oklch(15% 0.088 262)",
+          "oklch(26% 0.114 262)",
+          "oklch(38% 0.141 262)",
+          "oklch(49% 0.167 262)",
+          "oklch(61% 0.167 262)",
+          "oklch(72% 0.141 262)",
+          "oklch(84% 0.114 262)",
+          "oklch(95% 0.088 262)"
+        ],
+        "canonical": "oklch(48.9% 0.180 262)"
+      },
+      "red": {
+        "role": "tertiary",
+        "displayName": "Redline",
+        "tonalRamp": [
+          "oklch(15% 0.087 36)",
+          "oklch(26% 0.113 36)",
+          "oklch(38% 0.139 36)",
+          "oklch(49% 0.165 36)",
+          "oklch(61% 0.165 36)",
+          "oklch(72% 0.139 36)",
+          "oklch(84% 0.113 36)",
+          "oklch(95% 0.087 36)"
+        ],
+        "canonical": "oklch(56.1% 0.178 36)"
+      },
+      "red-wash": {
+        "role": "tertiary",
+        "displayName": "Redline Wash",
+        "tonalRamp": [
+          "oklch(15% 0.087 36)",
+          "oklch(26% 0.113 36)",
+          "oklch(38% 0.139 36)",
+          "oklch(49% 0.165 36)",
+          "oklch(61% 0.165 36)",
+          "oklch(72% 0.139 36)",
+          "oklch(84% 0.113 36)",
+          "oklch(95% 0.087 36)"
+        ]
+      },
+      "ink-panel-text": {
+        "role": "neutral",
+        "displayName": "Panel Text",
+        "tonalRamp": [
+          "oklch(15% 0.008 266)",
+          "oklch(26% 0.010 266)",
+          "oklch(38% 0.013 266)",
+          "oklch(49% 0.015 266)",
+          "oklch(61% 0.015 266)",
+          "oklch(72% 0.013 266)",
+          "oklch(84% 0.010 266)",
+          "oklch(95% 0.008 266)"
+        ],
+        "canonical": "oklch(88.8% 0.016 266)"
+      },
+      "ink-panel-muted": {
+        "role": "neutral",
+        "displayName": "Panel Muted",
+        "tonalRamp": [
+          "oklch(15% 0.016 266)",
+          "oklch(26% 0.021 266)",
+          "oklch(38% 0.026 266)",
+          "oklch(49% 0.031 266)",
+          "oklch(61% 0.031 266)",
+          "oklch(72% 0.026 266)",
+          "oklch(84% 0.021 266)",
+          "oklch(95% 0.016 266)"
+        ],
+        "canonical": "oklch(76.6% 0.033 266)"
+      },
+      "redline-light": {
+        "role": "tertiary",
+        "displayName": "Light Redline",
+        "tonalRamp": [
+          "oklch(15% 0.057 37)",
+          "oklch(26% 0.074 37)",
+          "oklch(38% 0.091 37)",
+          "oklch(49% 0.108 37)",
+          "oklch(61% 0.108 37)",
+          "oklch(72% 0.091 37)",
+          "oklch(84% 0.074 37)",
+          "oklch(95% 0.057 37)"
+        ],
+        "canonical": "oklch(75.7% 0.117 37)"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Cover name only, uppercase."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Sheet titles, uppercase, balanced wrap."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Schedule rows, project details, job roles, legend groups, uppercase."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Prose in ink-soft, 60-72ch measures; 1rem under 720px."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "One sheet lead or profile lead per sheet."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Title-block keys, schedule headers, form labels; uppercase."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Sheet IDs, dates, figure numbers, measurements only."
+      }
+    },
+    "shadows": [
+      {
+        "name": "button-lift",
+        "value": "0 6px 18px -8px rgba(20, 33, 61, 0.45)",
+        "purpose": "Primary button hover only; the system is otherwise flat."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "All state transitions (0.2s colour/border, 0.25s transforms)."
+      },
+      {
+        "name": "figure-draw",
+        "value": "stroke-dashoffset 1400 -> 0, 1.6s ease-out, staggered 0.1-1.1s",
+        "purpose": "Fig. 1 wires draw themselves once on load; static under prefers-reduced-motion."
+      },
+      {
+        "name": "node-in",
+        "value": "opacity 0 -> 1, blur(3px) -> 0, 0.6s ease-out, staggered",
+        "purpose": "Fig. 1 nodes appear with the drawing; static under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "1080px"
+      },
+      {
+        "name": "mobile",
+        "value": "720px"
+      }
+    ],
+    "background": {
+      "paperGrid": "linear-gradient(var(--grid-major) 1px, transparent 1px), linear-gradient(90deg, var(--grid-major) 1px, transparent 1px), linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px); background-size: 120px 120px, 120px 120px, 24px 24px, 24px 24px",
+      "navySheetGrid": "linear-gradient(rgba(243, 244, 241, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(243, 244, 241, 0.05) 1px, transparent 1px); background-size: 24px 24px"
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main call to action (Email me). Navy fill, blue on hover.",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\">Email me</a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 26px; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 600; font-size: 1.125rem; text-transform: uppercase; letter-spacing: 0.06em; text-decoration: none; border: 1.5px solid #14213d; border-radius: 0; cursor: pointer; transition: background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1), color 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-primary { background: var(--ink, #14213d); color: var(--paper, #f3f4f1); } .ds-btn-primary:hover { background: var(--blue, #2257c4); border-color: var(--blue, #2257c4); color: #fff; box-shadow: 0 6px 18px -8px rgba(20, 33, 61, 0.45); } .ds-btn:focus-visible { outline: 2px solid var(--blue, #2257c4); outline-offset: 3px; }"
+    },
+    {
+      "name": "Line Button",
+      "kind": "button",
+      "refersTo": "button-line",
+      "description": "Secondary action (LinkedIn). Outline that inverts to navy on hover.",
+      "html": "<a class=\"ds-btn ds-btn-line\" href=\"#\">LinkedIn</a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 26px; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 600; font-size: 1.125rem; text-transform: uppercase; letter-spacing: 0.06em; text-decoration: none; border: 1.5px solid #14213d; border-radius: 0; cursor: pointer; transition: background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1), color 0.2s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-line { background: transparent; color: var(--ink, #14213d); } .ds-btn-line:hover { background: var(--ink, #14213d); color: var(--paper, #f3f4f1); } .ds-btn:focus-visible { outline: 2px solid var(--blue, #2257c4); outline-offset: 3px; }"
+    },
+    {
+      "name": "Drawing Index",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Sticky nav with mono sheet numbers; the AI entry is always redline.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-mark\" href=\"#\"><span class=\"ds-mono\">A-00</span> P. Fuertes</a><ul><li><a class=\"ds-nav-link is-active\" href=\"#\"><span class=\"ds-mono\">A-01</span> Profile</a></li><li><a class=\"ds-nav-link ds-nav-link--ai\" href=\"#\"><span class=\"ds-mono\">A-02</span> Claude &amp; AI</a></li><li><a class=\"ds-nav-link\" href=\"#\"><span class=\"ds-mono\">A-03</span> Experience</a></li></ul></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 56px; padding: 0 16px; background: var(--paper, #f3f4f1); border-bottom: 1px solid var(--rule-strong, #14213d); } .ds-nav ul { list-style: none; display: flex; gap: 4px; margin: 0; padding: 0; } .ds-nav-mark { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 1.25rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink, #14213d); text-decoration: none; } .ds-mono { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.72em; letter-spacing: 0.02em; color: var(--ink-faint, #5d6880); margin-right: 2px; } .ds-nav-link { display: block; padding: 6px 10px; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 600; font-size: 1rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink-soft, #3d4a66); text-decoration: none; border: 1px solid transparent; transition: border-color 0.2s cubic-bezier(0.16, 1, 0.3, 1), color 0.2s cubic-bezier(0.16, 1, 0.3, 1); } .ds-nav-link:hover, .ds-nav-link.is-active { color: var(--ink, #14213d); border-color: var(--rule-strong, #14213d); } .ds-nav-link--ai, .ds-nav-link--ai .ds-mono { color: var(--red, #c7401a); } .ds-nav-link--ai:hover { color: var(--red, #c7401a); border-color: var(--red, #c7401a); } .ds-nav-link:focus-visible, .ds-nav-mark:focus-visible { outline: 2px solid var(--blue, #2257c4); outline-offset: 3px; }"
+    },
+    {
+      "name": "AI Tag",
+      "kind": "chip",
+      "refersTo": "ai-tag",
+      "description": "Redline revision tag with a drawn delta; precedes every AI/Claude claim.",
+      "html": "<p class=\"ds-ai-line\"><span class=\"ds-ai-tag\">AI</span> I architect AI-assisted development with Claude.</p>",
+      "css": ".ds-ai-line { font-family: 'Barlow', sans-serif; font-size: 1.0625rem; color: var(--ink-soft, #3d4a66); } .ds-ai-tag { display: inline-flex; align-items: center; gap: 4px; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.06em; line-height: 1; color: var(--red, #c7401a); border: 1px solid var(--red, #c7401a); padding: 3px 6px 3px 5px; vertical-align: 0.15em; margin-right: 4px; background: var(--paper, #f3f4f1); } .ds-ai-tag::before { content: ''; width: 9px; height: 8px; background: var(--red, #c7401a); clip-path: polygon(50% 0, 100% 100%, 0 100%); }"
+    },
+    {
+      "name": "Tags",
+      "kind": "chip",
+      "refersTo": "tag",
+      "description": "Square hairline tags for technologies; AI variant in redline.",
+      "html": "<ul class=\"ds-tags\"><li>Swift</li><li>Flutter</li><li class=\"is-ai\">Claude Code</li></ul>",
+      "css": ".ds-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; } .ds-tags li { font-family: 'Barlow', sans-serif; font-weight: 500; font-size: 0.85rem; padding: 3px 8px; border: 1px solid var(--rule, rgba(20, 33, 61, 0.22)); color: var(--ink-soft, #3d4a66); background: var(--paper, #f3f4f1); } .ds-tags li.is-ai { border-color: rgba(199, 64, 26, 0.45); color: var(--red, #c7401a); }"
+    },
+    {
+      "name": "Sheet Head",
+      "kind": "custom",
+      "description": "Section header: mono sheet ID and condensed caps title on one baseline over a 2px rule.",
+      "html": "<header class=\"ds-sheet-head\"><span class=\"ds-sheet-id\">A-03</span><h2 class=\"ds-sheet-title\">Experience</h2></header>",
+      "css": ".ds-sheet-head { display: flex; align-items: baseline; gap: 18px; padding-bottom: 14px; border-bottom: 2px solid var(--rule-strong, #14213d); } .ds-sheet-id { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.95rem; letter-spacing: 0.02em; color: var(--ink-faint, #5d6880); } .ds-sheet-title { margin: 0; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: clamp(2.5rem, 5.5vw, 4.25rem); line-height: 0.95; text-transform: uppercase; color: var(--ink, #14213d); }"
+    },
+    {
+      "name": "Schedule Row",
+      "kind": "custom",
+      "refersTo": "detail-bubble",
+      "description": "Ruled row numbered with a circular detail bubble.",
+      "html": "<div class=\"ds-row\"><span class=\"ds-bubble\">1</span><div><h3>Agent workflows</h3><p>Subagents, skills, hooks and MCP in Claude Code.</p></div></div>",
+      "css": ".ds-row { display: grid; grid-template-columns: 56px 1fr; gap: 24px; padding: 22px 0; border-top: 1px solid var(--rule-strong, #14213d); border-bottom: 1px solid var(--rule, rgba(20, 33, 61, 0.22)); } .ds-bubble { display: inline-grid; place-items: center; width: 2.1em; height: 2.1em; border: 1.5px solid currentColor; border-radius: 50%; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.85rem; line-height: 1; color: var(--blue, #2257c4); } .ds-row h3 { margin: 0 0 8px; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 1.6rem; line-height: 1.05; text-transform: uppercase; color: var(--ink, #14213d); } .ds-row p { margin: 0; font-family: 'Barlow', sans-serif; color: var(--ink-soft, #3d4a66); }"
+    },
+    {
+      "name": "Contact Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Bottom-rule field on the navy contact sheet.",
+      "html": "<div class=\"ds-field-wrap\"><label class=\"ds-label\" for=\"ds-email\">Email</label><input class=\"ds-field\" id=\"ds-email\" type=\"email\" placeholder=\"you@company.com\"></div>",
+      "css": ".ds-field-wrap { background: var(--ink, #14213d); padding: 24px; } .ds-label { display: block; font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; color: #a9b3c9; margin-bottom: 6px; } .ds-field { width: 100%; box-sizing: border-box; padding: 10px 12px; font-family: 'Barlow', sans-serif; font-size: 1rem; color: var(--paper, #f3f4f1); background: transparent; border: 0; border-bottom: 1px solid rgba(243, 244, 241, 0.55); border-radius: 0; caret-color: #f0957a; } .ds-field:focus { outline: none; border-bottom-color: var(--paper, #f3f4f1); background: rgba(243, 244, 241, 0.06); } .ds-field[aria-invalid='true'] { border-bottom-color: #f0957a; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Architecture Sheet",
+    "overview": "The page is a numbered set of engineering drawings. Every section is a sheet with its own ID (A-00 to A-07), a ruled head, and content laid out as the drafting conventions a reviewer already knows: a title block, schedules (ruled tables), detail bubbles, dimension lines, crop marks, and a self-drawing figure. The ground is cool drafting paper with a faint blue construction grid; everything is drawn in one navy ink.\n\nColour is semantic, not decorative. Navy ink carries type and linework, construction blue marks links and leaders, and redline is a revision mark reserved for Claude and AI work, so the AI thread is visible on every sheet without a dedicated colour story. Density is a working drawing's: hairline rules, square corners, condensed uppercase titles, generous sheet margins.\n\nThe world is the replacement of a dark-purple portfolio and rejects what that one was: dark mode by default, gradient hero, stat tiles, equal project cards.",
+    "keyCharacteristics": [
+      "Light drafting paper with a two-scale construction grid (24px minor, 120px major).",
+      "One ink (navy) for type and linework; hairline and 1.5px strokes, no fills for decoration.",
+      "Redline used only to mark AI/Claude content.",
+      "Condensed uppercase display type; mono only for sheet IDs, dates and measurements.",
+      "Square corners everywhere except the circular detail bubble.",
+      "One authored motion: the cover figure draws itself."
+    ],
+    "rules": [
+      {
+        "name": "The Redline Rule",
+        "body": "Redline means \"AI or Claude\". It never marks errors, emphasis, or decoration on the paper sheets; if the content is not about AI, it is not red.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Ink Rule",
+        "body": "Type and linework are drawn in navy. Hierarchy comes from weight, size and the ink-soft/ink-faint steps, not from new hues.",
+        "section": "colors"
+      },
+      {
+        "name": "The Annotation Rule",
+        "body": "JetBrains Mono appears only where a drawing would carry a code or measurement: sheet IDs, dates, figure numbers. Never for prose or headings.",
+        "section": "typography"
+      },
+      {
+        "name": "The Caps Rule",
+        "body": "Every Barlow Condensed role is uppercase; Barlow body is never uppercase.",
+        "section": "typography"
+      },
+      {
+        "name": "The Drawn Depth Rule",
+        "body": "Surfaces separate with rules and fills. A new surface gets a border, not a shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do start every section as a sheet: mono sheet ID plus condensed caps title on one baseline over a 2px navy rule.",
+      "Do mark every AI/Claude claim with the AI tag or redline, and nothing else with redline.",
+      "Do keep the construction grid on paper sheets (24px minor, 120px major) and a single 24px grid on the navy contact sheet.",
+      "Do separate content with ruled cells and hairlines, and number list-like content with detail bubbles.",
+      "Do give every interactive element the 2px blue focus outline (light redline on the navy sheet).",
+      "Do guard any entrance motion with `prefers-reduced-motion` and render the static drawing without it."
+    ],
+    "donts": [
+      "Don't round box corners; the only curve is the detail bubble.",
+      "Don't add shadows to surfaces; depth is drawn with rules and fills.",
+      "Don't use redline for errors or emphasis on paper sheets.",
+      "Don't set prose, headings or buttons in JetBrains Mono.",
+      "Don't reintroduce the replaced world: dark-mode-by-default pages, gradient heroes, stat tiles, or equal project cards."
+    ]
+  }
+}

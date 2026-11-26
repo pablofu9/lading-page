@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "codex-grid-background",
+        "value": "*",
+        "files": [
+          "styles.css"
+        ],
+        "createdAt": "2026-11-26T08:12:15.706Z",
+        "reason": "Direction contract (Architecture Sheet, chosen by user on decision page): drafting-paper construction grid is the world's ground"
+      }
+    ]
+  }
+}
