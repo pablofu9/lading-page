@@ -631,7 +631,7 @@ strong {
 /* certification stamp (AI sheet) */
 .cert-stamp {
   display: grid;
-  grid-template-columns: auto 1fr auto;
+  grid-template-columns: 1fr auto;
   align-items: baseline;
   gap: 6px 24px;
   max-width: 900px;
@@ -639,15 +639,6 @@ strong {
   padding: 16px 20px;
   border: 1.5px solid var(--red);
   background: var(--paper);
-}
-
-.cert-stamp-key {
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 0.85rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--red);
 }
 
 .cert-stamp-title {
@@ -660,12 +651,12 @@ strong {
 }
 
 .cert-stamp-meta {
-  grid-column: 2;
+  grid-column: 1;
   color: var(--ink-soft);
 }
 
 .cert-stamp-link {
-  grid-column: 3;
+  grid-column: 2;
   grid-row: 1 / span 2;
   align-self: center;
   font-family: var(--font-display);
