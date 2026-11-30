@@ -628,6 +628,65 @@ strong {
   margin-bottom: 36px;
 }
 
+/* certification stamp (AI sheet) */
+.cert-stamp {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: baseline;
+  gap: 6px 24px;
+  max-width: 900px;
+  margin-bottom: 36px;
+  padding: 16px 20px;
+  border: 1.5px solid var(--red);
+  background: var(--paper);
+}
+
+.cert-stamp-key {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--red);
+}
+
+.cert-stamp-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.6rem;
+  line-height: 1.05;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.cert-stamp-meta {
+  grid-column: 2;
+  color: var(--ink-soft);
+}
+
+.cert-stamp-link {
+  grid-column: 3;
+  grid-row: 1 / span 2;
+  align-self: center;
+  font-family: var(--font-display);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--blue);
+}
+
+@media (max-width: 720px) {
+  .cert-stamp {
+    grid-template-columns: 1fr;
+  }
+  .cert-stamp-meta,
+  .cert-stamp-link {
+    grid-column: 1;
+    grid-row: auto;
+    justify-self: start;
+  }
+}
+
 /* profile */
 .profile-grid {
   display: grid;
